@@ -179,3 +179,4 @@ The runtime requirements include Flask, Flask-CORS, Flask-Limiter, Flask-Marshma
 - The default secret key is only for local demonstration. Set `SECRET_KEY` for any real deployment.
 - The app binds to localhost by default. Change the bind address deliberately when testing in a lab network.
 #
+# DevSecOps
